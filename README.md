@@ -1,2 +1,2 @@
 # lifesim
-A life simulator built using HTML. Download it from Releases.
+LifeSim is a game to simulate life, made using HTML/Gemini Pro.
